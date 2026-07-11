@@ -1,6 +1,6 @@
 # Hi there, I'm Akbar! 👋
 
-### Backend & Fullstack Developer | Node.js & Java Enthusiast
+### Backend & Fullstack Developer | Node.js Enthusiast
 
 Information Technology student focused on building Scalable Backend systems and efficient RESTful APIs.
 Currently diving deep into Microservices architecture, SQL Database optimization, and Fullstack system integration.
