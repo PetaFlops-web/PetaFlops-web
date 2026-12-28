@@ -2,7 +2,7 @@
 
 # Akbar Vabiansyah
 
-**Backend & Fullstack Developer**
+**Fullstack Developer & AI Engineer**
 
 Information Technology student who builds REST APIs, web apps, and mobile apps,<br>
 with a strong focus on scalable backend systems.
